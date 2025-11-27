@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SmartDo (智办)",
+  "description": "一个由 Google Gemini 驱动的智能待办事项管理应用。支持自然语言创建任务、AI拆解子任务以及智能优先级建议。",
+  "requestFramePermissions": []
+}
